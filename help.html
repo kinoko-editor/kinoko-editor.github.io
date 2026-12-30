@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使い方 | Sumi Editor - 澄エディタ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header><div class="wrap">
+  <a class="name" href="./">Sumi Editor - 澄エディタ</a>
+  <nav aria-label="メニュー"><ul>
+    <li><a href="./#features">機能</a></li>
+    <li><a href="./#download">ダウンロード</a></li>
+    <li><a href="help.html">使い方</a></li>
+    <li><a href="./#news">更新情報</a></li>
+    <li><a href="./#contact">お問い合わせ</a></li>
+  </ul></nav>
+</div></header>
+<main id="main" class="wrap help">
+<h1>Sumi Editorの使い方</h1>
+<p>Markdownを知らなくても、見たまま文書を編集できるエディタです。文書は一般的なMarkdownファイル（<code>.md</code>）として保存されます。</p>
+<h2>はじめに</h2>
+<ul>
+<li><strong>新しく書く</strong>：「新規作成」を押すか、<code>Ctrl+N</code>を押します。</li>
+<li><strong>文書を開く</strong>：「開く」を押すか、<code>Ctrl+O</code>を押します。ファイルを画面にドロップしても開けます。</li>
+<li><strong>保存する</strong>：<code>Ctrl+S</code>を押します。別の名前で保存するときは<code>Ctrl+Shift+S</code>を押します。</li>
+</ul>
+<p>以前開いた文書は、「ファイル」メニューの「最近開いたファイル」から選べます。</p>
+<h2>3つのモード</h2>
+<p>画面右上で切り替えます。切り替えても、編集中の内容と表示位置は引き継がれます。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>モード</th>
+<th>できること</th>
+<th>キー</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>閲覧</td>
+<td>整った表示で読む。誤って書き換える心配がない</td>
+<td><code>Alt+1</code></td>
+</tr>
+<tr>
+<td>リッチ編集</td>
+<td>見たまま編集する。書式はツールバーで付ける</td>
+<td><code>Alt+2</code></td>
+</tr>
+<tr>
+<td>ソース編集</td>
+<td>Markdownの原文を直接編集する</td>
+<td><code>Alt+3</code></td>
+</tr>
+</tbody></table></div>
+<p>日本語の変換中に切り替えると、変換を確定するか取り消すまで待ってから切り替わります。</p>
+<h2>文書を編集する</h2>
+<p>リッチ編集では、文字を選んでツールバーのボタンを押すと書式が付きます。見出し、リスト、引用などは書式の一覧から選びます。</p>
+<p>図、数式、脚注、HTMLなどは、内容が壊れないよう読み取り専用で表示されます。変更するときは、ソース編集に切り替えてください。</p>
+<h3>画像</h3>
+<p>表示できるのは、保存済みの文書と同じフォルダー、またはその中のフォルダーにある画像です。1枚の上限は20 MiBです。安全のため、インターネット上の画像は読み込みません。</p>
+<h3>図</h3>
+<p>コードブロックの言語名を<code>mermaid</code>にすると、閲覧・印刷・PDFで図として表示されます。</p>
+<pre><code class="language-markdown">```mermaid
+flowchart LR
+  受付 --&gt; 確認 --&gt; 完了
+```
+</code></pre>
+<h2>検索と置換</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>キー</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>検索</td>
+<td><code>Ctrl+F</code></td>
+</tr>
+<tr>
+<td>置換</td>
+<td><code>Ctrl+H</code></td>
+</tr>
+</tbody></table></div>
+<p>置換は、変更前後を確認してから反映されます。閲覧モードでは置換できません。</p>
+<h2>印刷とPDF</h2>
+<p><code>Ctrl+P</code>で印刷の画面を開きます。プレビューを見ながら、用紙の向き、ページ番号、ページ範囲を設定できます。PDFにするときは、プリンターの一覧から「PDFとして保存」を選びます。</p>
+<h2>そのほかのキー</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>キー</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>元に戻す／やり直し</td>
+<td><code>Ctrl+Z</code>／<code>Ctrl+Y</code></td>
+</tr>
+<tr>
+<td>次のタブ</td>
+<td><code>Ctrl+Tab</code></td>
+</tr>
+<tr>
+<td>タブを閉じる</td>
+<td><code>Ctrl+W</code></td>
+</tr>
+</tbody></table></div>
+<h2>困ったとき</h2>
+<h3>編集中にアプリやPCが止まった</h3>
+<p>未保存の内容は10秒ごとに控えを取っています。次に起動したとき、復元する文書を選べます。元のファイルは、保存するまで変わりません。</p>
+<h3>「別のアプリで更新されています」と表示された</h3>
+<p>開いた後に、別のアプリがファイルを書き換えています。自分の編集を残すなら「別名保存」、相手の変更を取り込むなら「再読み込み」を選びます。再読み込みすると、自分の編集は失われます。</p>
+<h3>文書の画面が表示されない</h3>
+<p>表示にはMicrosoft Edge WebView2 ランタイムが必要です。Windows 11には通常入っています。見つからない場合は、Microsoftの公式サイトから入手してください。</p>
+<p>以前の版のSumi Editorを同時に起動していると、表示できないことがあります。以前の版を終了してから開き直してください。</p>
+<h2>通信とデータの保存場所</h2>
+<p>インターネットに接続していなくても、すべての機能を使えます。Sumi Editor自身は、利用状況の収集や広告の表示を行いません。</p>
+<p>ただし、画面の表示に使っているWebView2は、インターネットに接続している場合、独自にMicrosoftへ通信することがあります。Microsoftは、WebView2の必須の診断データの収集はアプリ側から停止できないと説明しています。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>保存するもの</th>
+<th>場所</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>最近開いたファイルの一覧、復元用の控え（暗号化）</td>
+<td><code>%LOCALAPPDATA%\Sumi</code></td>
+</tr>
+<tr>
+<td>表示用の一時データ</td>
+<td><code>%LOCALAPPDATA%\SumiEditor</code></td>
+</tr>
+</tbody></table></div>
+<p>使うのをやめるときは、Sumi Editorのフォルダーを削除し、必要に応じて上の2つも削除してください。未保存の内容の控えも消えます。</p>
+</main>
+<footer><div class="wrap"><p>Sumi Editor - 澄エディタ</p></div></footer>
+</body>
+</html>
