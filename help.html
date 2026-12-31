@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>使い方 | Kinoko Editor - キノコエディタ</title>
-<meta name="description" content="Kinoko Editor（キノコエディタ）の使い方。文書の開き方と保存、3つのモード、検索と置換、印刷とPDF、困ったときの対処を説明します。">
+<meta name="description" content="Kinoko Editor（キノコエディタ）の使い方。文書の開き方と保存、3つのモード、検索と置換、印刷とPDF、新しい版への更新、困ったときの対処を説明します。">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Kinoko Editor - キノコエディタ">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="使い方 | Kinoko Editor - キノコエディタ">
-<meta property="og:description" content="Kinoko Editor（キノコエディタ）の使い方。文書の開き方と保存、3つのモード、検索と置換、印刷とPDF、困ったときの対処を説明します。">
+<meta property="og:description" content="Kinoko Editor（キノコエディタ）の使い方。文書の開き方と保存、3つのモード、検索と置換、印刷とPDF、新しい版への更新、困ったときの対処を説明します。">
 <meta property="og:url" content="https://kinoko-editor.github.io/help.html">
 <meta property="og:image" content="https://kinoko-editor.github.io/images/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="キノコのアイコンと、Kinoko Editorのリッチ編集の画面">
+<meta property="og:image:alt" content="キノコのアイコンと、流れ図を表示したKinoko Editorの閲覧の画面">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -38,6 +38,7 @@
 <ul>
 <li><strong>新しく書く</strong>：「新規作成」を押すか、<code>Ctrl+N</code>を押します。</li>
 <li><strong>文書を開く</strong>：「開く」を押すか、<code>Ctrl+O</code>を押します。ファイルを画面にドロップしても開けます。</li>
+<li><strong>文書を直す</strong>：開いた文書は、まず「閲覧」で表示されます。直すときは、画面右上で「リッチ編集」に切り替えます。</li>
 <li><strong>保存する</strong>：<code>Ctrl+S</code>を押します。別の名前で保存するときは<code>Ctrl+Shift+S</code>を押します。</li>
 </ul>
 <p>以前開いた文書は、「ファイル」メニューの「最近開いたファイル」から選べます。</p>
@@ -48,6 +49,8 @@
 <li>「PCでアプリを選択する」を選び、展開したフォルダーの<code>kinoko.exe</code>を選びます。</li>
 <li>確認の画面が表示されたら、「常に使う」を選びます。</li>
 </ol>
+<p>ファイル名の<code>.md</code>が見えないときは、エクスプローラーの「表示」メニューから「表示」、「ファイル名拡張子」の順に選びます。</p>
+<p>ダブルクリックした文書は、文書ごとに別の画面で開きます。1つの画面のタブにまとめたいときは、「開く」を使うか、ファイルを画面にドロップしてください。</p>
 <p>設定した後で<code>kinoko.exe</code>のフォルダーを移動すると、開けなくなります。先に置き場所を決めてから設定してください。</p>
 <h2>3つのモード</h2>
 <p>画面右上で切り替えます。切り替えても、編集中の内容と表示位置は引き継がれます。</p>
@@ -78,6 +81,7 @@
 <p>日本語の変換中に切り替えると、変換を確定するか取り消すまで待ってから切り替わります。</p>
 <h2>文書を編集する</h2>
 <p>リッチ編集では、文字を選んでツールバーのボタンを押すと書式が付きます。見出し、リスト、引用などは書式の一覧から選びます。</p>
+<p>直した段落、リスト、表は、記号や空白の書き方が整えられることがあります。たとえば、<code>*</code>で書いたリストは<code>-</code>に変わります。リストや表は、一部だけ直しても全体が対象です。直していない段落や表は、原文のまま残ります。書き方も変えたくないときは、ソース編集で直してください。</p>
 <p>図、数式、脚注、HTMLなどは、内容が壊れないよう読み取り専用で表示されます。変更するときは、ソース編集に切り替えてください。</p>
 <h3>画像</h3>
 <p>表示できるのは、保存済みの文書と同じフォルダー、またはその中のフォルダーにある画像です。1枚の上限は20 MiBです。安全のため、インターネット上の画像は読み込みません。</p>
@@ -129,6 +133,13 @@ flowchart LR
 <td><code>Ctrl+W</code></td>
 </tr>
 </tbody></table></div>
+<h2 id="update">新しい版に更新する</h2>
+<ol>
+<li>Kinoko Editorを終了します。</li>
+<li>新しい版のZIPファイルを右クリックし、「すべて展開」を選びます。</li>
+<li>展開したフォルダーの中身をすべて、今使っているフォルダーにコピーして上書きします。</li>
+</ol>
+<p>同じフォルダーを使い続けるので、ダブルクリックで開く設定もそのまま使えます。最近開いたファイルの一覧も引き継がれます。</p>
 <h2>困ったとき</h2>
 <h3>編集中にアプリやPCが止まった</h3>
 <p>未保存の内容は10秒ごとに控えを取っています。次に起動したとき、復元する文書を選べます。元のファイルは、保存するまで変わりません。</p>

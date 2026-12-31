@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kinoko Editor - キノコエディタ | Windows 11向けMarkdown専用エディタ</title>
-<meta name="description" content="渡されたMarkdownの設計書を、見たまま読んで、直して、印刷。元のファイルの文字コードや改行を守って保存する、Windows 11向けの無料エディタです。">
+<meta name="description" content="渡されたMarkdownの設計書を、見たまま読んで、直して、印刷。直していない段落や表は原文のまま残す、Windows 11向けの無料エディタです。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kinoko Editor - キノコエディタ">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:title" content="Markdownを知らなくても、見たまま書ける。 | Kinoko Editor">
-<meta property="og:description" content="渡されたMarkdownの設計書を、見たまま読んで、直して、印刷。元のファイルの文字コードや改行を守って保存する、Windows 11向けの無料エディタです。">
+<meta property="og:title" content="Markdownを知らなくても、読めて、直せる。 | Kinoko Editor">
+<meta property="og:description" content="渡されたMarkdownの設計書を、見たまま読んで、直して、印刷。直していない段落や表は原文のまま残す、Windows 11向けの無料エディタです。">
 <meta property="og:url" content="https://kinoko-editor.github.io/">
 <meta property="og:image" content="https://kinoko-editor.github.io/images/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="キノコのアイコンと、Kinoko Editorのリッチ編集の画面">
+<meta property="og:image:alt" content="キノコのアイコンと、流れ図を表示したKinoko Editorの閲覧の画面">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <!-- style.cssを変えたら、v=の数字を増やす（ブラウザーに残った古いスタイルを使わせないため） -->
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -34,8 +34,8 @@
 </div></header>
 <main id="main">
 <div class="hero"><div class="wrap">
-  <h1>Markdownを知らなくても、見たまま書ける。</h1>
-  <p>渡されたMarkdownの設計書を、文書作成ソフトのような感覚で読んで、直して、印刷。文字コードや改行など、元のファイルの形を守って保存する<strong>Markdown専用</strong>エディタです。</p>
+  <h1>Markdownを知らなくても、読めて、直せる。</h1>
+  <p>渡されたMarkdownの設計書を、文書作成ソフトのような感覚で読んで、直して、印刷。直していない段落や表は原文のまま残す、<strong>Markdown専用</strong>エディタです。</p>
   <ul class="reasons">
     <li>開いただけでは、ファイルを変えない</li>
     <li>流れ図も、図のまま読める</li>
@@ -46,17 +46,16 @@
     <a class="button" href="help.html">使い方を見る</a>
   </div>
   <small>無料・Windows 11（x64）・インストール不要・アカウント登録不要</small>
-  <a class="shot" href="images/rich-top.png"><picture><source media="(max-width: 600px)" srcset="images/rich-top-small.png" width="600" height="552"><img src="images/rich-top.png" width="1184" height="552" alt="リッチ編集の画面。書式のボタンが並び、見出しと表が整って表示されている（選ぶと拡大表示）"></picture></a>
+  <a class="shot" href="images/view.png"><picture><source media="(max-width: 600px)" srcset="images/view-small.png" width="590" height="625"><img src="images/view-top.png" width="1184" height="630" alt="閲覧の画面。見出し、表、流れ図が整って表示されている（選ぶと拡大表示）"></picture></a>
 </div></div>
 
 <section><div class="wrap">
   <h2>概要</h2>
-  <p>Markdownの設計書や手順書を受け取り、読み方や直し方に困っている方のためのエディタです。</p>
-  <p>Markdownは、見出しや表などを簡単な記号で表す文書の形式です。Kinoko Editorは、この形式の文書を読む・書く・印刷することに絞って作っています。Word文書やプログラムの編集には対応していません。</p>
+  <p>Markdownは、見出しや表などを簡単な記号で表す文書の形式です。Kinoko Editorは、この形式の設計書や手順書を受け取り、読み方や直し方に困っている方のために作っています。Word文書やプログラムの編集には対応していません。</p>
   <div class="table"><table>
     <tr><th scope="row">対応する文書</th><td>Markdown（<code>.md</code>、<code>.markdown</code>）</td></tr>
     <tr><th scope="row">対応OS</th><td>Windows 11（x64）</td></tr>
-    <tr><th scope="row">必要なもの</th><td>Microsoft Edge WebView2（通常はWindows 11に含まれています）</td></tr>
+    <tr><th scope="row">必要なもの</th><td>Microsoft Edge WebView2（通常は導入済み）</td></tr>
     <tr><th scope="row">価格・ライセンス</th><td>無料・<a href="https://github.com/kinoko-editor/kinoko/blob/main/LICENSE">MIT License</a></td></tr>
   </table></div>
 </div></section>
@@ -65,17 +64,17 @@
   <h2>目的に合わせて選べる3つのモード</h2>
   <div class="modes">
     <div class="mode"><div>
-      <h3>リッチ編集</h3>
-      <p>文書作成ソフトのように、見たまま編集できます。見出しや太字、表はツールバーから付けられます。</p>
-    </div><a class="shot" href="images/rich-top.png"><img src="images/rich-detail.png" width="740" height="450" loading="lazy" alt="リッチ編集の画面の拡大。太字、箇条書き、表、画像のボタンが並んでいる（選ぶと全体を表示）"></a></div>
-    <div class="mode"><div>
       <h3>閲覧</h3>
-      <p>文書を整った形で読めます。流れ図も図のまま表示します。誤って書き換える心配がありません。</p>
-    </div><a class="shot" href="images/view.png"><picture><source media="(max-width: 600px)" srcset="images/view-small.png" width="590" height="625"><img src="images/view.png" width="1184" height="721" loading="lazy" alt="閲覧の画面。見出し、表、流れ図が整って表示されている（選ぶと拡大表示）"></picture></a></div>
+      <p>文書を整った形で読めます。流れ図も図のまま表示します。開いた文書はまずこのモードで表示されるので、誤って書き換える心配がありません。</p>
+    </div><a class="shot" href="images/view.png"><picture><source media="(max-width: 600px)" srcset="images/view-detail-small.png" width="585" height="140"><img src="images/view-detail.png" width="970" height="345" loading="lazy" alt="閲覧の画面の拡大。表と流れ図が整って表示されている（選ぶと全体を表示）"></picture></a></div>
+    <div class="mode"><div>
+      <h3>リッチ編集</h3>
+      <p>文書を直すときは、画面右上でこのモードに切り替えます。文書作成ソフトのように見たまま編集でき、見出しや太字、表はツールバーから付けられます。</p>
+    </div><a class="shot" href="images/rich-top.png"><picture><source media="(max-width: 600px)" srcset="images/rich-top-small.png" width="600" height="345"><img src="images/rich-detail.png" width="740" height="450" loading="lazy" alt="リッチ編集の画面の拡大。太字、箇条書き、表、画像のボタンが並んでいる（選ぶと全体を表示）"></picture></a></div>
     <div class="mode"><div>
       <h3>ソース編集</h3>
       <p>Markdownの原文を直接編集できます。記法は色分けされ、行番号も表示されます。</p>
-    </div><a class="shot" href="images/source.png"><picture><source media="(max-width: 600px)" srcset="images/source-small.png" width="640" height="625"><img src="images/source.png" width="1184" height="721" loading="lazy" alt="ソース編集の画面。Markdownの原文と行番号が表示されている（選ぶと拡大表示）"></picture></a></div>
+    </div><a class="shot" href="images/source.png"><picture><source media="(max-width: 600px)" srcset="images/source-small.png" width="640" height="415"><img src="images/source.png" width="1184" height="721" loading="lazy" alt="ソース編集の画面。Markdownの原文と行番号が表示されている（選ぶと拡大表示）"></picture></a></div>
   </div>
   <p class="after">モードを切り替えても、編集中の内容と表示位置はそのままです。</p>
 </div></section>
@@ -83,22 +82,20 @@
 <section><div class="wrap">
   <h2>読むときも、直すときも便利な機能</h2>
   <dl class="points">
-    <div><dt>複数のタブ</dt><dd>いくつもの文書を1つの画面で開き、切り替えながら読めます。</dd></div>
+    <div><dt>複数のタブ</dt><dd>「開く」やドロップで開いた文書を1つの画面にまとめ、切り替えながら読めます。</dd></div>
     <div><dt>目次</dt><dd>見出しの一覧から、読みたい場所へ移動できます。</dd></div>
     <div><dt>検索と置換</dt><dd>文書内の言葉を探せます。置換は、変更前後を確かめてから反映します。</dd></div>
-    <div><dt>印刷とPDF出力</dt><dd>プレビューを見ながら、用紙の向きやページ範囲を設定できます。</dd></div>
     <div><dt>ライトとダークの配色</dt><dd>見やすい配色に切り替えられます。文字の拡大と縮小もできます。</dd></div>
-    <div><dt>外部の画像を読み込まない</dt><dd>文書にインターネット上の画像が指定されていても、自動では読み込みません。</dd></div>
   </dl>
 </div></section>
 
 <section><div class="wrap">
-  <h2>大切な文書を、意図せず変えない</h2>
+  <h2>大切な文書を守る工夫</h2>
   <dl class="points">
-    <div><dt>元の形を守って保存</dt><dd>文字コードや改行の種類を引き継ぎます。開いただけ、モードを切り替えただけでは、ファイルは変わりません。</dd></div>
+    <div><dt>直していない部分は原文のまま</dt><dd>開いただけ、モードを切り替えただけでは、ファイルは変わりません。文字コードや改行の種類も引き継ぎます。リッチ編集で直した段落やリスト、表は、記号や空白の書き方が整えられることがあります。</dd></div>
     <div><dt>扱えない書き方は保護</dt><dd>数式やHTMLなど、リッチ編集で扱えない部分は読み取り専用で表示し、原文のまま残します。</dd></div>
     <div><dt>もしものときも復元</dt><dd>未保存の内容を10秒ごとに控えます。アプリやPCが突然止まっても、次の起動時に復元できます。</dd></div>
-    <div><dt>インターネットなしで使える</dt><dd>編集、保存、印刷、PDF出力まで、すべて手元のPCだけで動きます。</dd></div>
+    <div><dt>インターネットなしで使える</dt><dd>編集から印刷まで、すべて手元のPCだけで動きます。文書に指定された外部の画像も、自動では読み込みません。</dd></div>
   </dl>
 </div></section>
 
@@ -111,7 +108,7 @@
     <li>ダウンロードしたZIPファイルを右クリックし、「すべて展開」を選びます。</li>
     <li>展開したフォルダーの<code>kinoko.exe</code>を開きます。</li>
   </ol>
-  <p><code>.md</code>ファイルをダブルクリックで開く設定は、<a href="help.html#open-with">使い方</a>で説明しています。</p>
+  <p><code>.md</code>ファイルをダブルクリックで開く設定は<a href="help.html#open-with">ダブルクリックで開けるようにする</a>、新しい版への入れ替えは<a href="help.html#update">新しい版に更新する</a>をご覧ください。</p>
   <div class="note">
     <h3>初めて起動するとき</h3>
     <p>現在の版には、発行元を証明する電子署名がありません。そのため、Windowsが「WindowsによってPCが保護されました」と表示することがあります。</p>
@@ -144,7 +141,7 @@
 </div></section>
 
 <section id="contact"><div class="wrap">
-  <h2>お問い合わせ・開発</h2>
+  <h2>連絡先・開発</h2>
   <ul>
     <li><a href="https://github.com/kinoko-editor/kinoko/issues">GitHub Issues</a>：不具合の報告やご要望はこちらへ。投稿にはGitHubのアカウントが必要です。</li>
     <li><a href="https://github.com/kinoko-editor/kinoko">ソースコード</a>：本体の開発を行っているリポジトリです。</li>
