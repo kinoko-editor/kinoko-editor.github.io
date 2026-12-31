@@ -18,6 +18,7 @@ header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-cont
 header .name { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); text-decoration: none; }
 nav ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; margin: 0; padding: 0; }
 nav a { display: inline-block; padding: 6px 0; }
+@media (max-width: 600px) { nav ul { gap: 4px 12px; font-size: .85rem; } }
 h1, h2, h3 { line-height: 1.45; text-wrap: balance; word-break: auto-phrase; }
 h1 { font-size: clamp(1.9rem, 1.3rem + 2.6vw, 3rem); margin: 0 0 16px; }
 h2 { font-size: 1.6rem; margin: 0 0 16px; }
@@ -26,6 +27,8 @@ p { margin: 0 0 16px; max-width: 42em; }
 .hero { background: var(--panel); padding-block: 40px 0; }
 .hero p { color: var(--muted); font-size: 1.1rem; }
 .hero strong { color: var(--ink); }
+.reasons { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 28px; font-weight: 700; }
+.reasons li::before { content: "✓" / ""; color: var(--accent); margin-right: 8px; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 24px 12px; }
 .button { display: inline-block; padding: 12px 24px; border: 2px solid var(--accent); border-radius: 8px; font-weight: 700; text-decoration: none; }
 .button.main { background: var(--accent); color: var(--on-accent); }
@@ -35,6 +38,10 @@ img { display: block; width: 100%; height: auto; border: 1px solid var(--line); 
 .hero img { margin-top: 28px; border-bottom: 0; border-radius: 10px 10px 0 0; }
 /* アイコンは22×24pxのドット絵。整数倍で表示し、輪郭をぼかさない。 */
 header .icon { flex: none; width: 22px; height: 24px; border: 0; border-radius: 0; image-rendering: pixelated; }
+.origin { display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; }
+.origin > div { flex: 1 1 280px; }
+.origin img { flex: none; width: 132px; height: 144px; border: 0; border-radius: 0; image-rendering: pixelated; }
+.shot { display: block; }
 section { padding-block: 56px 0; }
 .modes { display: grid; gap: 40px; margin-top: 28px; }
 .after { margin-top: 28px; }

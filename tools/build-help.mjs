@@ -8,6 +8,7 @@ const app = resolve(process.argv[2] ?? "../kinoko")
 const { marked } = await import(new URL("file:///" + createRequire(app + "/src/Kinoko.Web/package.json").resolve("marked")))
 const body = marked.parse(readFileSync(app + "/help/help.md", "utf8"))
   .replaceAll("<table>", '<div class="table"><table>').replaceAll("</table>", "</table></div>")
+  .replace("<h3>ダブルクリックで開けるようにする</h3>", '<h3 id="open-with">ダブルクリックで開けるようにする</h3>') // トップからのリンク先
 const index = readFileSync(new URL("../index.html", import.meta.url), "utf8")
 const header = index.match(/<a class="skip"[\s\S]*?<\/header>/)[0].replace(/href="#(?!main")/g, 'href="./#')
 const style = index.match(/<link rel="stylesheet"[^>]*>/)[0]
