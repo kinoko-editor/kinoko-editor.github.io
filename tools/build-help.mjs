@@ -10,6 +10,7 @@ const body = marked.parse(readFileSync(app + "/help/help.md", "utf8"))
   .replaceAll("<table>", '<div class="table"><table>').replaceAll("</table>", "</table></div>")
 const index = readFileSync(new URL("../index.html", import.meta.url), "utf8")
 const header = index.match(/<a class="skip"[\s\S]*?<\/header>/)[0].replace(/href="#(?!main")/g, 'href="./#')
+const style = index.match(/<link rel="stylesheet"[^>]*>/)[0]
 const footer = index.match(/<footer>[\s\S]*?<\/footer>/)[0]
 writeFileSync(new URL("../help.html", import.meta.url), `<!doctype html>
 <html lang="ja">
@@ -18,7 +19,7 @@ writeFileSync(new URL("../help.html", import.meta.url), `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>使い方 | Kinoko Editor - キノコエディタ</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
-<link rel="stylesheet" href="style.css">
+${style}
 </head>
 <body>
 ${header}
