@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kinoko Editor - キノコエディタ | Windows 11向けMarkdown専用エディタ</title>
-<meta name="description" content="Kinoko Editor（キノコエディタ）は、Markdownを知らなくても見たまま書ける、Windows 11向けの無料のMarkdown専用エディタです。">
+<meta name="description" content="渡されたMarkdownの設計書を、見たまま読んで、直して、印刷。元のファイルの文字コードや改行を守って保存する、Windows 11向けの無料エディタです。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kinoko Editor - キノコエディタ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Markdownを知らなくても、見たまま書ける。 | Kinoko Editor">
+<meta property="og:description" content="渡されたMarkdownの設計書を、見たまま読んで、直して、印刷。元のファイルの文字コードや改行を守って保存する、Windows 11向けの無料エディタです。">
+<meta property="og:url" content="https://kinoko-editor.github.io/">
+<meta property="og:image" content="https://kinoko-editor.github.io/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="キノコのアイコンと、Kinoko Editorのリッチ編集の画面">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <!-- style.cssを変えたら、v=の数字を増やす（ブラウザーに残った古いスタイルを使わせないため） -->
 <link rel="stylesheet" href="style.css?v=2">
@@ -24,13 +35,13 @@
 <main id="main">
 <div class="hero"><div class="wrap">
   <h1>Markdownを知らなくても、見たまま書ける。</h1>
-  <p>Kinoko Editor（キノコエディタ）は、<strong>Markdown専用</strong>のエディタです。受け取った設計書をすぐに読み、そのまま直して保存できます。</p>
+  <p>渡されたMarkdownの設計書を、文書作成ソフトのような感覚で読んで、直して、印刷。文字コードや改行など、元のファイルの形を守って保存する<strong>Markdown専用</strong>エディタです。</p>
   <div class="actions">
     <a class="button main" href="#download">ダウンロード</a>
     <a class="button" href="help.html">使い方を見る</a>
   </div>
   <small>無料・Windows 11（x64）・インストール不要・アカウント登録不要</small>
-  <img src="images/rich.png" width="1184" height="721" alt="リッチ編集の画面。書式のボタンが並び、見出しと表が整って表示されている">
+  <img src="images/rich-top.png" width="1184" height="552" alt="リッチ編集の画面。書式のボタンが並び、見出しと表が整って表示されている">
 </div></div>
 
 <section><div class="wrap">
@@ -72,8 +83,9 @@
 
 <section id="download"><div class="wrap">
   <h2>ダウンロード</h2>
-  <p>GitHubの配布ページから、名前が<code>win-x64.zip</code>で終わるファイルを入手してください。</p>
-  <p><a class="button main" href="https://github.com/kinoko-editor/kinoko/releases/latest">配布ページを開く</a></p>
+  <!-- 新しい版を公開したら、リンク先・版の番号・容量を更新する -->
+  <p><a class="button main" href="https://github.com/kinoko-editor/kinoko/releases/download/v0.2.0/KinokoEditor-0.2.0-win-x64.zip">ダウンロード（ZIP・約67MB）</a></p>
+  <p>現在の版はVer. 0.2.0です。別途インストールしなくても動くように、必要な実行環境（.NET）を同梱しているため、この容量になっています。変更点や確認用のファイルは、<a href="https://github.com/kinoko-editor/kinoko/releases/latest">GitHubの配布ページ</a>にあります。</p>
   <ol>
     <li>ダウンロードしたZIPファイルを右クリックし、「すべて展開」を選びます。</li>
     <li>展開したフォルダーの<code>kinoko.exe</code>を開きます。</li>
@@ -81,12 +93,12 @@
   <div class="note">
     <h3>初めて起動するとき</h3>
     <p>現在の版には、発行元を証明する電子署名がありません。そのため、Windowsが「WindowsによってPCが保護されました」と表示することがあります。</p>
-    <p>この配布ページから入手したファイルであることを確認できた場合は、「詳細情報」から「実行」を選ぶと起動できます。</p>
+    <p>このページまたはGitHubの配布ページから入手したファイルであることを確認できた場合は、「詳細情報」から「実行」を選ぶと起動できます。</p>
     <p>スマート アプリ コントロールが有効なPCでは、起動できないことがあります。その場合は、保護機能を無効にせず、電子署名付きの版をお待ちください。提供時期は未定です。</p>
   </div>
   <details>
     <summary>ファイルが正しいか確かめる</summary>
-    <p>PowerShellで次を実行し、表示された値が配布ページの<code>.sha256</code>ファイルの値と同じか確認します。</p>
+    <p>PowerShellで次を実行し、表示された値がGitHubの配布ページの<code>.sha256</code>ファイルの値と同じか確認します。</p>
     <pre><code>Get-FileHash .\KinokoEditor-*-win-x64.zip</code></pre>
   </details>
 </div></section>

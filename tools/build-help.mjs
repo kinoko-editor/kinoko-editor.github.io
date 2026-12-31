@@ -18,6 +18,18 @@ writeFileSync(new URL("../help.html", import.meta.url), `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>使い方 | Kinoko Editor - キノコエディタ</title>
+<meta name="description" content="Kinoko Editor（キノコエディタ）の使い方。文書の開き方と保存、3つのモード、検索と置換、印刷とPDF、困ったときの対処を説明します。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kinoko Editor - キノコエディタ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="使い方 | Kinoko Editor - キノコエディタ">
+<meta property="og:description" content="Kinoko Editor（キノコエディタ）の使い方。文書の開き方と保存、3つのモード、検索と置換、印刷とPDF、困ったときの対処を説明します。">
+<meta property="og:url" content="https://kinoko-editor.github.io/help.html">
+<meta property="og:image" content="https://kinoko-editor.github.io/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="キノコのアイコンと、Kinoko Editorのリッチ編集の画面">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 ${style}
 </head>
