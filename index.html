@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <!-- style.cssを変えたら、v=の数字を増やす（ブラウザーに残った古いスタイルを使わせないため） -->
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -29,23 +29,29 @@
     <li><a href="#download">ダウンロード</a></li>
     <li><a href="help.html">使い方</a></li>
     <li><a href="#news">更新情報</a></li>
-    <li><a href="#contact">お問い合わせ</a></li>
+    <li><a href="#contact">連絡先</a></li>
   </ul></nav>
 </div></header>
 <main id="main">
 <div class="hero"><div class="wrap">
   <h1>Markdownを知らなくても、見たまま書ける。</h1>
   <p>渡されたMarkdownの設計書を、文書作成ソフトのような感覚で読んで、直して、印刷。文字コードや改行など、元のファイルの形を守って保存する<strong>Markdown専用</strong>エディタです。</p>
+  <ul class="reasons">
+    <li>開いただけでは、ファイルを変えない</li>
+    <li>流れ図も、図のまま読める</li>
+    <li>印刷もPDF出力も、これ1つで</li>
+  </ul>
   <div class="actions">
     <a class="button main" href="#download">ダウンロード</a>
     <a class="button" href="help.html">使い方を見る</a>
   </div>
   <small>無料・Windows 11（x64）・インストール不要・アカウント登録不要</small>
-  <img src="images/rich-top.png" width="1184" height="552" alt="リッチ編集の画面。書式のボタンが並び、見出しと表が整って表示されている">
+  <a class="shot" href="images/rich-top.png"><picture><source media="(max-width: 600px)" srcset="images/rich-top-small.png" width="600" height="552"><img src="images/rich-top.png" width="1184" height="552" alt="リッチ編集の画面。書式のボタンが並び、見出しと表が整って表示されている（選ぶと拡大表示）"></picture></a>
 </div></div>
 
 <section><div class="wrap">
   <h2>概要</h2>
+  <p>Markdownの設計書や手順書を受け取り、読み方や直し方に困っている方のためのエディタです。</p>
   <p>Markdownは、見出しや表などを簡単な記号で表す文書の形式です。Kinoko Editorは、この形式の文書を読む・書く・印刷することに絞って作っています。Word文書やプログラムの編集には対応していません。</p>
   <div class="table"><table>
     <tr><th scope="row">対応する文書</th><td>Markdown（<code>.md</code>、<code>.markdown</code>）</td></tr>
@@ -57,18 +63,33 @@
 
 <section id="features"><div class="wrap">
   <h2>目的に合わせて選べる3つのモード</h2>
-  <p><strong>リッチ編集</strong>は、文書作成ソフトのように見たまま編集するモードです。見出しや太字、表はツールバーから付けられます。</p>
   <div class="modes">
+    <div class="mode"><div>
+      <h3>リッチ編集</h3>
+      <p>文書作成ソフトのように、見たまま編集できます。見出しや太字、表はツールバーから付けられます。</p>
+    </div><a class="shot" href="images/rich-top.png"><img src="images/rich-detail.png" width="740" height="450" loading="lazy" alt="リッチ編集の画面の拡大。太字、箇条書き、表、画像のボタンが並んでいる（選ぶと全体を表示）"></a></div>
     <div class="mode"><div>
       <h3>閲覧</h3>
       <p>文書を整った形で読めます。流れ図も図のまま表示します。誤って書き換える心配がありません。</p>
-    </div><img src="images/view.png" width="1184" height="721" loading="lazy" alt="閲覧の画面。見出し、表、流れ図が整って表示されている"></div>
+    </div><a class="shot" href="images/view.png"><picture><source media="(max-width: 600px)" srcset="images/view-small.png" width="590" height="625"><img src="images/view.png" width="1184" height="721" loading="lazy" alt="閲覧の画面。見出し、表、流れ図が整って表示されている（選ぶと拡大表示）"></picture></a></div>
     <div class="mode"><div>
       <h3>ソース編集</h3>
       <p>Markdownの原文を直接編集できます。記法は色分けされ、行番号も表示されます。</p>
-    </div><img src="images/source.png" width="1184" height="721" loading="lazy" alt="ソース編集の画面。Markdownの原文と行番号が表示されている"></div>
+    </div><a class="shot" href="images/source.png"><picture><source media="(max-width: 600px)" srcset="images/source-small.png" width="640" height="625"><img src="images/source.png" width="1184" height="721" loading="lazy" alt="ソース編集の画面。Markdownの原文と行番号が表示されている（選ぶと拡大表示）"></picture></a></div>
   </div>
   <p class="after">モードを切り替えても、編集中の内容と表示位置はそのままです。</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>読むときも、直すときも便利な機能</h2>
+  <dl class="points">
+    <div><dt>複数のタブ</dt><dd>いくつもの文書を1つの画面で開き、切り替えながら読めます。</dd></div>
+    <div><dt>目次</dt><dd>見出しの一覧から、読みたい場所へ移動できます。</dd></div>
+    <div><dt>検索と置換</dt><dd>文書内の言葉を探せます。置換は、変更前後を確かめてから反映します。</dd></div>
+    <div><dt>印刷とPDF出力</dt><dd>プレビューを見ながら、用紙の向きやページ範囲を設定できます。</dd></div>
+    <div><dt>ライトとダークの配色</dt><dd>見やすい配色に切り替えられます。文字の拡大と縮小もできます。</dd></div>
+    <div><dt>外部の画像を読み込まない</dt><dd>文書にインターネット上の画像が指定されていても、自動では読み込みません。</dd></div>
+  </dl>
 </div></section>
 
 <section><div class="wrap">
@@ -90,6 +111,7 @@
     <li>ダウンロードしたZIPファイルを右クリックし、「すべて展開」を選びます。</li>
     <li>展開したフォルダーの<code>kinoko.exe</code>を開きます。</li>
   </ol>
+  <p><code>.md</code>ファイルをダブルクリックで開く設定は、<a href="help.html#open-with">使い方</a>で説明しています。</p>
   <div class="note">
     <h3>初めて起動するとき</h3>
     <p>現在の版には、発行元を証明する電子署名がありません。そのため、Windowsが「WindowsによってPCが保護されました」と表示することがあります。</p>
@@ -114,9 +136,11 @@
 
 <section id="name"><div class="wrap">
   <h2>名前の由来</h2>
+  <div class="origin"><img src="images/kinoko.png" width="132" height="144" loading="lazy" alt="緑色のキノコが描かれた、白いリングノートのドット絵"><div>
   <p><strong>小さく、軽く、書きやすく。</strong></p>
   <p>日本の自然を感じるカタカナ3文字の名前を探す中で、覚えやすく、絵にしてもすぐにわかる「キノコ」を選びました。</p>
   <p>誰もが気軽に文章を書ける道具を目指して、小さなオープンソースのエディタを少しずつ育てていきます。</p>
+  </div></div>
 </div></section>
 
 <section id="contact"><div class="wrap">
