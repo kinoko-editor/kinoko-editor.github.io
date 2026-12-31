@@ -1,2 +1,2 @@
-# sumi-editor.github.io
-Sumi Editor - 澄エディタ Official Website
+# kinoko-editor.github.io
+Kinoko Editor - キノコエディタ Official Website
