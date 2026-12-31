@@ -18,7 +18,7 @@ header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-cont
 header .name { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); text-decoration: none; }
 nav ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; margin: 0; padding: 0; }
 nav a { display: inline-block; padding: 6px 0; }
-@media (max-width: 600px) { nav ul { gap: 4px 12px; font-size: .85rem; } }
+@media (max-width: 600px) { body { line-height: 1.8; } nav ul { gap: 4px 12px; font-size: .85rem; } }
 h1, h2, h3 { line-height: 1.45; text-wrap: balance; word-break: auto-phrase; }
 h1 { font-size: clamp(1.9rem, 1.3rem + 2.6vw, 3rem); margin: 0 0 16px; }
 h2 { font-size: 1.6rem; margin: 0 0 16px; }
@@ -43,7 +43,9 @@ header .icon { flex: none; width: 22px; height: 24px; border: 0; border-radius: 
 .origin img { flex: none; width: 132px; height: 144px; border: 0; border-radius: 0; image-rendering: pixelated; }
 .shot { display: block; }
 section { padding-block: 56px 0; }
+@media (max-width: 600px) { section { padding-top: 40px; } }
 .modes { display: grid; gap: 40px; margin-top: 28px; }
+@media (max-width: 600px) { .modes { gap: 28px; margin-top: 16px; } }
 .after { margin-top: 28px; }
 .mode { display: grid; gap: 12px 32px; align-items: center; }
 @media (min-width: 800px) { .mode { grid-template-columns: 5fr 8fr; } }
@@ -67,6 +69,7 @@ pre code { padding: 0; background: none; }
 table { border-collapse: collapse; }
 th, td { min-width: 5em; border: 1px solid var(--line); padding: 8px 14px; text-align: left; }
 th { background: var(--panel); }
+@media (max-width: 600px) { th, td { padding: 6px 10px; } }
 .help { padding-block: 40px 0; max-width: 820px; }
 .help h2 { margin-top: 48px; }
 .help h3 { margin-top: 28px; }
