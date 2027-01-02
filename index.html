@@ -53,7 +53,7 @@
   <h2>概要</h2>
   <p>Markdownは、見出しや表などを簡単な記号で表す文書の形式です。Kinoko Editorは、この形式の設計書や手順書を受け取り、読み方や直し方に困っている方のために作っています。Word文書やプログラムの編集には対応していません。</p>
   <div class="table"><table>
-    <tr><th scope="row">対応する文書</th><td>Markdown（<code>.md</code>、<code>.markdown</code>）</td></tr>
+    <tr><th scope="row">対応する文書</th><td>Markdown（<code>.md</code>、<code>.markdown</code>）、表に色や結合を付けられるKinoko Markdown（<code>.knmd</code>）</td></tr>
     <tr><th scope="row">対応OS</th><td>Windows 11（x64）、macOS 15以降（Apple シリコン）</td></tr>
     <tr><th scope="row">必要なもの</th><td>Windowsのみ：Microsoft Edge WebView2（通常は導入済み）</td></tr>
     <tr><th scope="row">価格・ライセンス</th><td>無料・<a href="https://github.com/kinoko-editor/kinoko/blob/main/LICENSE">MIT License</a></td></tr>
@@ -85,6 +85,8 @@
     <div><dt>複数のタブ</dt><dd>「開く」やドロップ、ダブルクリックで開いた文書を1つの画面にまとめ、切り替えながら読めます。</dd></div>
     <div><dt>目次</dt><dd>見出しの一覧から、読みたい場所へ移動できます。</dd></div>
     <div><dt>検索と置換</dt><dd>文書内の言葉を探せます。置換は、変更前後を確かめてから反映します。</dd></div>
+    <div><dt>Excelとのやり取り</dt><dd>Excelでコピーしたセルを、表の行と列に分けて貼り付けられます。表のセルを選んでコピーし、Excelに貼り付けることもできます。</dd></div>
+    <div><dt>表の色と結合</dt><dd>専用の形式（<code>.knmd</code>）で保存すると、セルの結合や色、列幅などを付けられます。書式を外した<code>.md</code>にも書き出せます。</dd></div>
     <div><dt>見やすさの調整</dt><dd>ライトとダークの配色、行間、段落の間隔を好みに合わせて変えられ、次回も同じ設定で使えます。文字の拡大と縮小もできます。</dd></div>
   </dl>
 </div></section>
@@ -103,10 +105,10 @@
   <h2>ダウンロード</h2>
   <!-- 新しい版を公開したら、リンク先・版の番号・容量を更新する -->
   <div class="actions">
-    <a class="button main" href="https://github.com/kinoko-editor/kinoko/releases/download/v0.5.1/KinokoEditor-0.5.1-win-x64.zip">Windows版（ZIP・約64MB）</a>
-    <a class="button main" href="https://github.com/kinoko-editor/kinoko/releases/download/v0.5.1/KinokoEditor-0.5.1-mac-arm64.zip">Mac版（ZIP・約55MB）</a>
+    <a class="button main" href="https://github.com/kinoko-editor/kinoko/releases/download/v0.6.0/KinokoEditor-0.6.0-win-x64.zip">Windows版（ZIP・約64MB）</a>
+    <a class="button main" href="https://github.com/kinoko-editor/kinoko/releases/download/v0.6.0/KinokoEditor-0.6.0-mac-arm64.zip">Mac版（ZIP・約55MB）</a>
   </div>
-  <p>現在の版はVer. 0.5.1です。Mac版はApple シリコン（M1以降）のMac用で、Intel製プロセッサのMacでは動きません。別途インストールしなくても動くように、必要な実行環境（.NET）を同梱しているため、この容量になっています。変更点や確認用のファイルは、<a href="https://github.com/kinoko-editor/kinoko/releases/latest">GitHubの配布ページ</a>にあります。</p>
+  <p>現在の版はVer. 0.6.0です。Mac版はApple シリコン（M1以降）のMac用で、Intel製プロセッサのMacでは動きません。別途インストールしなくても動くように、必要な実行環境（.NET）を同梱しているため、この容量になっています。変更点や確認用のファイルは、<a href="https://github.com/kinoko-editor/kinoko/releases/latest">GitHubの配布ページ</a>にあります。</p>
 
   <h3>Windows版を使い始める</h3>
   <ol>
@@ -153,6 +155,7 @@
 <section id="news"><div class="wrap">
   <h2>更新情報</h2>
   <dl class="news">
+    <div><dt><time datetime="2027-01-02">2027-01-02</time></dt><dd><a href="https://github.com/kinoko-editor/kinoko/releases/tag/v0.6.0">Ver. 0.6.0</a>を公開しました。Excelの表を行と列に分けて貼り付けられるようになりました。専用の形式で保存すると、表に色や結合も付けられます。</dd></div>
     <div><dt><time datetime="2027-01-02">2027-01-02</time></dt><dd><a href="https://github.com/kinoko-editor/kinoko/releases/tag/v0.5.1">Ver. 0.5.1</a>を公開しました。Mac版で、選んだ行と違う行に書式が付くことがある問題などを直しました。</dd></div>
     <div><dt><time datetime="2027-01-02">2027-01-02</time></dt><dd><a href="https://github.com/kinoko-editor/kinoko/releases/tag/v0.5.0">Ver. 0.5.0</a>を公開しました。Macでも使えるようになりました。</dd></div>
     <div><dt><time datetime="2027-01-01">2027-01-01</time></dt><dd><a href="https://github.com/kinoko-editor/kinoko/releases/tag/v0.4.0">Ver. 0.4.0</a>を公開しました。行間や段落の間隔を変えられるようになりました。</dd></div>
