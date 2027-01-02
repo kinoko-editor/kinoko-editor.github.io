@@ -55,6 +55,7 @@ dt { font-weight: 700; border-top: 3px solid var(--accent); padding-top: 10px; }
 dd { margin: 4px 0 0; }
 .note { background: var(--panel); border-radius: 10px; padding: 20px 24px; margin-block: 20px; }
 .note > :last-child { margin-bottom: 0; }
+.platform { margin-top: 40px; }
 .news { margin: 0 0 16px; }
 .news div { display: flex; flex-wrap: wrap; gap: 0 20px; }
 .news dt { border: 0; padding: 0; min-width: 6.5em; }

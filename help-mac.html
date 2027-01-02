@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使い方（Mac版） | Kinoko Editor - キノコエディタ</title>
+<meta name="description" content="Kinoko Editor（キノコエディタ）Mac版の使い方。文書の開き方と保存、3つのモード、検索と置換、印刷とPDF、新しい版への更新、困ったときの対処を説明します。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kinoko Editor - キノコエディタ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="使い方（Mac版） | Kinoko Editor - キノコエディタ">
+<meta property="og:description" content="Kinoko Editor（キノコエディタ）Mac版の使い方。文書の開き方と保存、3つのモード、検索と置換、印刷とPDF、新しい版への更新、困ったときの対処を説明します。">
+<meta property="og:url" content="https://kinoko-editor.github.io/help-mac.html">
+<meta property="og:image" content="https://kinoko-editor.github.io/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="キノコのアイコンと、流れ図を表示したKinoko Editorの閲覧の画面">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header><div class="wrap">
+  <a class="name" href="./"><img class="icon" src="images/kinoko.png" width="22" height="24" alt="">Kinoko Editor - キノコエディタ</a>
+  <nav aria-label="メニュー"><ul>
+    <li><a href="./#features">機能</a></li>
+    <li><a href="./#download">ダウンロード</a></li>
+    <li><a href="help.html">使い方</a></li>
+    <li><a href="./#news">更新情報</a></li>
+    <li><a href="./#contact">連絡先</a></li>
+  </ul></nav>
+</div></header>
+<main id="main" class="wrap help">
+<h1>Kinoko Editorの使い方（Mac版）</h1>
+<p>このページはMac版の説明です。<a href="help.html">Windows版の使い方</a>もあります。</p>
+<p>Markdownを知らなくても、見たまま文書を編集できるエディタです。文書は一般的なMarkdownファイル（<code>.md</code>）として保存されます。</p>
+<p>キーの記号は、<code>⌘</code>がcommand、<code>⇧</code>がshift、<code>⌥</code>がoption、<code>⌃</code>がcontrolを表します。</p>
+<h2>はじめに</h2>
+<ul>
+<li><strong>新しく書く</strong>：「新規作成」を押すか、<code>⌘N</code>を押します。</li>
+<li><strong>文書を開く</strong>：「開く」を押すか、<code>⌘O</code>を押します。ファイルを画面やDockのアイコンにドロップしても開けます。</li>
+<li><strong>文書を直す</strong>：開いた文書は、まず「閲覧」で表示されます。直すときは、画面右上で「リッチ編集」に切り替えます。</li>
+<li><strong>保存する</strong>：<code>⌘S</code>を押します。別の名前で保存するときは<code>⇧⌘S</code>を押します。</li>
+</ul>
+<p>以前開いた文書は、「ファイル」メニューの「最近開いたファイル…」から選べます。</p>
+<h3 id="open-with">ダブルクリックで開けるようにする</h3>
+<p><code>.md</code>ファイルをダブルクリックしたとき、Kinoko Editorで開くように設定できます。</p>
+<ol>
+<li>先に「Kinoko Editor」を「アプリケーション」フォルダーに移します。</li>
+<li>Finderで<code>.md</code>ファイルを1つ選び、<code>⌘I</code>を押します。</li>
+<li>「このアプリケーションで開く」で「Kinoko Editor」を選びます。</li>
+<li>ほかの<code>.md</code>ファイルも同じように開くときは、「すべてを変更…」を押します。</li>
+</ol>
+<p>設定しなくても、右クリックの「このアプリケーションで開く」から選べます。すでに開いているときは、同じ画面の新しいタブで開きます。</p>
+<h2>3つのモード</h2>
+<p>画面右上で切り替えます。切り替えても、編集中の内容と表示位置は引き継がれます。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>モード</th>
+<th>できること</th>
+<th>キー</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>閲覧</td>
+<td>整った表示で読む。誤って書き換える心配がない</td>
+<td><code>⌘1</code></td>
+</tr>
+<tr>
+<td>リッチ編集</td>
+<td>見たまま編集する。書式は操作バーで付ける</td>
+<td><code>⌘2</code></td>
+</tr>
+<tr>
+<td>ソース編集</td>
+<td>Markdownの原文を直接編集する</td>
+<td><code>⌘3</code></td>
+</tr>
+</tbody></table></div>
+<p>日本語の変換中に切り替えると、変換を確定するか取り消すまで待ってから切り替わります。</p>
+<h2>文書を編集する</h2>
+<p>リッチ編集では、文字を選んで操作バーのボタンを押すと書式が付きます。見出し、リスト、引用などは書式の一覧から選びます。</p>
+<p>本文での改行は、次の2通りです。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>結果</th>
+<th>原文</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enter</code></td>
+<td>新しい段落を作る</td>
+<td>空行が1行入る</td>
+</tr>
+<tr>
+<td><code>Shift+Enter</code></td>
+<td>同じ段落の中で改行する</td>
+<td>行末に空白2つと改行が入る</td>
+</tr>
+</tbody></table></div>
+<p>Enterを続けて押して空けた行は、閲覧や印刷でも数どおりに残ります。GitHubなど、ほかのアプリでは1つの区切りにまとまることがあります。</p>
+<p>ソース編集で改行を1つだけ入れた行は、Kinoko Editorでは次の行に表示しますが、GitHubなどでは前の行とつながることがあります。</p>
+<p>直した段落、リスト、表は、記号や空白の書き方が整えられることがあります。たとえば、<code>*</code>で書いたリストは<code>-</code>に変わります。リストや表は、一部だけ直しても全体が対象です。直していない段落や表は、原文のまま残ります。書き方も変えたくないときは、ソース編集で直してください。</p>
+<p>図、数式、脚注、HTMLなどは、内容が壊れないよう読み取り専用で表示されます。変更するときは、ソース編集に切り替えてください。</p>
+<h3>画像</h3>
+<p>表示できるのは、保存済みの文書と同じフォルダー、またはその中のフォルダーにある画像です。1枚の上限は20 MiBです。安全のため、インターネット上の画像は読み込みません。</p>
+<h3>図</h3>
+<p>コードブロックの言語名を<code>mermaid</code>にすると、閲覧・印刷・PDFで図として表示されます。</p>
+<pre><code class="language-markdown">```mermaid
+flowchart LR
+  受付 --&gt; 確認 --&gt; 完了
+```
+</code></pre>
+<h2>行間と間隔を変える</h2>
+<p>「設定」メニューの「行間と間隔…」か<code>⌘,</code>で、文書の見た目を変えられます。値を変えると、すぐに反映されます。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>選べる値</th>
+<th>初期値</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>行間</td>
+<td>文字の大きさの1〜2.5倍</td>
+<td>1.5倍</td>
+</tr>
+<tr>
+<td>段落の間隔</td>
+<td>0〜2行分</td>
+<td>0.5行分</td>
+</tr>
+<tr>
+<td>配置</td>
+<td>左揃え、両端揃え</td>
+<td>両端揃え</td>
+</tr>
+</tbody></table></div>
+<p>開いた文書すべてと、印刷・PDFに使われます。文書ファイルの内容は変わらないため、ほかの人やほかのアプリの表示には影響しません。見出し、表、コードは、いつも左揃えです。ソース編集の表示は変わりません。</p>
+<h2>検索と置換</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>キー</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>検索</td>
+<td><code>⌘F</code></td>
+</tr>
+<tr>
+<td>置換</td>
+<td><code>⌥⌘F</code></td>
+</tr>
+</tbody></table></div>
+<p>置換は、変更前後を確認してから反映されます。閲覧モードでは置換できません。</p>
+<h2>印刷とPDF</h2>
+<p><code>⌘P</code>で印刷プレビューを開きます。仕上がりを見ながら、用紙の向きとページ番号の有無を選べます。用紙はA4です。</p>
+<ul>
+<li><strong>印刷する</strong>：「印刷…」を押すと、Mac標準の印刷画面が開きます。プリンター、部数、ページの範囲はここで選びます。</li>
+<li><strong>PDFにする</strong>：「PDFとして保存…」を押し、保存先を選びます。</li>
+</ul>
+<h2>そのほかのキー</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>キー</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>元に戻す／やり直す</td>
+<td><code>⌘Z</code>／<code>⇧⌘Z</code></td>
+</tr>
+<tr>
+<td>太字／斜体（リッチ編集）</td>
+<td><code>⌘B</code>／<code>⌘I</code></td>
+</tr>
+<tr>
+<td>次のタブ</td>
+<td><code>⌃Tab</code></td>
+</tr>
+<tr>
+<td>タブを閉じる</td>
+<td><code>⌘W</code></td>
+</tr>
+<tr>
+<td>終了する</td>
+<td><code>⌘Q</code></td>
+</tr>
+</tbody></table></div>
+<p>ウインドウを閉じても、アプリは終了しません。Dockのアイコンを押すと、もう一度開きます。</p>
+<h2>初めて起動するとき</h2>
+<p>Kinoko EditorにはAppleの署名と公証（Appleによる安全確認）が付いていないため、最初の起動はMacに止められます。入手先を確かめたうえで、次の操作で許可してください。</p>
+<ol>
+<li>公式サイト（<a href="https://kinoko-editor.github.io/">https://kinoko-editor.github.io/</a> ）か、GitHubの配布ページから取得したことを確かめます。</li>
+<li>「Kinoko Editor」を開き、表示された警告を「完了」で閉じます。「ゴミ箱に入れる」は押さないでください。</li>
+<li>「システム設定」の「プライバシーとセキュリティ」を開き、下のほうにある「このまま開く」を押します。</li>
+<li>確認の画面でもう一度「このまま開く」を押します。パスワードなどの入力を求められることがあります。</li>
+</ol>
+<p>次回からは、そのまま開けます。会社や学校が管理しているMacでは、許可できないことがあります。</p>
+<h3>ファイルが壊れていないか確かめる</h3>
+<p>配布ページには、ZIPファイルと、確かめるための値（SHA-256）を並べて掲載しています。「ターミナル」で次のように入力し、表示された値が同じなら、途中で壊れたり書き換えられたりしていません。<code>shasum -a 256 </code>まで入力し、ZIPファイルをターミナルの画面にドロップすると、場所を入力できます。</p>
+<pre><code class="language-sh">shasum -a 256 ~/Downloads/KinokoEditor-（版番号）-mac-arm64.zip
+</code></pre>
+<h2 id="update">新しい版に更新する</h2>
+<ol>
+<li>Kinoko Editorを<code>⌘Q</code>で終了します。</li>
+<li>新しい版のZIPファイルをダブルクリックして展開します。</li>
+<li>展開した「Kinoko Editor」を「アプリケーション」フォルダーに移し、「置き換える」を選びます。</li>
+<li>「初めて起動するとき」と同じ操作で、もう一度許可します。</li>
+</ol>
+<p>最近開いたファイルの一覧、設定、復元用の控えは引き継がれます。</p>
+<h2>困ったとき</h2>
+<h3>編集中にアプリやMacが止まった</h3>
+<p>未保存の内容は10秒ごとに控えを取っています。次に起動したとき、復元する文書を選べます。元のファイルは、保存するまで変わりません。</p>
+<h3>「別のアプリで更新されています」と表示された</h3>
+<p>開いた後に、別のアプリがファイルを書き換えています。自分の編集を残すなら「別名保存」、相手の変更を取り込むなら「再読み込み」を選びます。再読み込みすると、自分の編集は失われます。</p>
+<h3>「壊れているため開けません」と表示された</h3>
+<p>ダウンロードか展開が途中で終わっている可能性があります。ZIPファイルを取得し直し、値を確かめてから展開してください。</p>
+<h2>通信とデータの保存場所</h2>
+<p>インターネットに接続していなくても、すべての機能を使えます。Kinoko Editor自身は、利用状況の収集や広告の表示を行いません。画面の表示には、macOSに入っているWebKitを使います。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>保存するもの</th>
+<th>場所</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>最近開いたファイルの一覧、設定</td>
+<td><code>~/Library/Application Support/KinokoEditor</code></td>
+</tr>
+<tr>
+<td>復元用の控え（暗号化）</td>
+<td><code>~/Library/Application Support/KinokoEditor/Recovery</code></td>
+</tr>
+<tr>
+<td>macOSが記録する画面の情報</td>
+<td><code>~/Library/Preferences/io.github.kinoko-editor.kinoko.plist</code></td>
+</tr>
+</tbody></table></div>
+<p>この場所は、Finderの「移動」メニューの「フォルダへ移動…」に貼り付けると開けます。</p>
+<p>使うのをやめるときは、「アプリケーション」フォルダーのKinoko Editorをゴミ箱に入れ、必要に応じて上の保存場所も削除してください。未保存の内容の控えも消えます。</p>
+</main>
+<footer><div class="wrap"><p>Kinoko Editor - キノコエディタ</p></div></footer>
+</body>
+</html>

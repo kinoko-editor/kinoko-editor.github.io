@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kinoko Editor - キノコエディタ | Windows 11向けMarkdown専用エディタ</title>
-<meta name="description" content="渡されたMarkdownの設計書を、見たまま読んで、直して、印刷。直していない段落や表は原文のまま残す、Windows 11向けの無料エディタです。">
+<title>Kinoko Editor - キノコエディタ | WindowsとMacのMarkdown専用エディタ</title>
+<meta name="description" content="渡されたMarkdownの設計書を、見たまま読んで、直して、印刷。直していない段落や表は原文のまま残す、WindowsとMacで使える無料エディタです。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kinoko Editor - キノコエディタ">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="Markdownを知らなくても、読めて、直せる。 | Kinoko Editor">
-<meta property="og:description" content="渡されたMarkdownの設計書を、見たまま読んで、直して、印刷。直していない段落や表は原文のまま残す、Windows 11向けの無料エディタです。">
+<meta property="og:description" content="渡されたMarkdownの設計書を、見たまま読んで、直して、印刷。直していない段落や表は原文のまま残す、WindowsとMacで使える無料エディタです。">
 <meta property="og:url" content="https://kinoko-editor.github.io/">
 <meta property="og:image" content="https://kinoko-editor.github.io/images/og.png">
 <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <!-- style.cssを変えたら、v=の数字を増やす（ブラウザーに残った古いスタイルを使わせないため） -->
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -45,7 +45,7 @@
     <a class="button main" href="#download">ダウンロード</a>
     <a class="button" href="help.html">使い方を見る</a>
   </div>
-  <small>無料・Windows 11（x64）・インストール不要・アカウント登録不要</small>
+  <small>無料・Windows 11（x64）／Mac（Apple シリコン、macOS 15以降）・アカウント登録不要</small>
   <a class="shot" href="images/view.png"><picture><source media="(max-width: 600px)" srcset="images/view-small.png" width="590" height="625"><img src="images/view-top.png" width="1184" height="630" alt="閲覧の画面。見出し、表、流れ図が整って表示されている（選ぶと拡大表示）"></picture></a>
 </div></div>
 
@@ -54,8 +54,8 @@
   <p>Markdownは、見出しや表などを簡単な記号で表す文書の形式です。Kinoko Editorは、この形式の設計書や手順書を受け取り、読み方や直し方に困っている方のために作っています。Word文書やプログラムの編集には対応していません。</p>
   <div class="table"><table>
     <tr><th scope="row">対応する文書</th><td>Markdown（<code>.md</code>、<code>.markdown</code>）</td></tr>
-    <tr><th scope="row">対応OS</th><td>Windows 11（x64）</td></tr>
-    <tr><th scope="row">必要なもの</th><td>Microsoft Edge WebView2（通常は導入済み）</td></tr>
+    <tr><th scope="row">対応OS</th><td>Windows 11（x64）、macOS 15以降（Apple シリコン）</td></tr>
+    <tr><th scope="row">必要なもの</th><td>Windowsのみ：Microsoft Edge WebView2（通常は導入済み）</td></tr>
     <tr><th scope="row">価格・ライセンス</th><td>無料・<a href="https://github.com/kinoko-editor/kinoko/blob/main/LICENSE">MIT License</a></td></tr>
   </table></div>
 </div></section>
@@ -95,15 +95,20 @@
     <div><dt>直していない部分は原文のまま</dt><dd>開いただけ、モードを切り替えただけでは、ファイルは変わりません。文字コードや改行の種類も引き継ぎます。リッチ編集で直した段落やリスト、表は、記号や空白の書き方が整えられることがあります。</dd></div>
     <div><dt>扱えない書き方は保護</dt><dd>数式やHTMLなど、リッチ編集で扱えない部分は読み取り専用で表示し、原文のまま残します。</dd></div>
     <div><dt>もしものときも復元</dt><dd>未保存の内容を10秒ごとに控えます。アプリやPCが突然止まっても、次の起動時に復元できます。</dd></div>
-    <div><dt>インターネットなしで使える</dt><dd>編集から印刷まで、すべて手元のPCだけで動きます。文書に指定された外部の画像も、自動では読み込みません。</dd></div>
+    <div><dt>インターネットなしで使える</dt><dd>編集から印刷まで、すべて手元のPCやMacだけで動きます。文書に指定された外部の画像も、自動では読み込みません。</dd></div>
   </dl>
 </div></section>
 
 <section id="download"><div class="wrap">
   <h2>ダウンロード</h2>
   <!-- 新しい版を公開したら、リンク先・版の番号・容量を更新する -->
-  <p><a class="button main" href="https://github.com/kinoko-editor/kinoko/releases/download/v0.4.0/KinokoEditor-0.4.0-win-x64.zip">ダウンロード（ZIP・約64MB）</a></p>
-  <p>現在の版はVer. 0.4.0です。別途インストールしなくても動くように、必要な実行環境（.NET）を同梱しているため、この容量になっています。変更点や確認用のファイルは、<a href="https://github.com/kinoko-editor/kinoko/releases/latest">GitHubの配布ページ</a>にあります。</p>
+  <div class="actions">
+    <a class="button main" href="https://github.com/kinoko-editor/kinoko/releases/download/v0.5.0/KinokoEditor-0.5.0-win-x64.zip">Windows版（ZIP・約64MB）</a>
+    <a class="button main" href="https://github.com/kinoko-editor/kinoko/releases/download/v0.5.0/KinokoEditor-0.5.0-mac-arm64.zip">Mac版（ZIP・約52MB）</a>
+  </div>
+  <p>現在の版はVer. 0.5.0です。Mac版はApple シリコン（M1以降）のMac用で、Intel製プロセッサのMacでは動きません。別途インストールしなくても動くように、必要な実行環境（.NET）を同梱しているため、この容量になっています。変更点や確認用のファイルは、<a href="https://github.com/kinoko-editor/kinoko/releases/latest">GitHubの配布ページ</a>にあります。</p>
+
+  <h3>Windows版を使い始める</h3>
   <ol>
     <li>ダウンロードしたZIPファイルを右クリックし、「すべて展開」を選びます。</li>
     <li>展開したフォルダーの<code>kinoko.exe</code>を開きます。</li>
@@ -111,20 +116,44 @@
   <p><code>.md</code>ファイルをダブルクリックで開く設定は<a href="help.html#open-with">ダブルクリックで開けるようにする</a>、新しい版への入れ替えは<a href="help.html#update">新しい版に更新する</a>をご覧ください。</p>
   <div class="note">
     <h3>初めて起動するとき</h3>
-    <p>現在の版には、発行元を証明する電子署名がありません。そのため、Windowsが「WindowsによってPCが保護されました」と表示することがあります。</p>
+    <p>Windows版には、発行元を証明する電子署名がありません。そのため、Windowsが「WindowsによってPCが保護されました」と表示することがあります。</p>
     <p>このページまたはGitHubの配布ページから入手したファイルであることを確認できた場合は、「詳細情報」から「実行」を選ぶと起動できます。</p>
     <p>スマート アプリ コントロールが有効なPCでは、起動できないことがあります。電子署名付きの版は今のところないため、その場合はご利用いただけません。保護機能は無効にしないでください。</p>
   </div>
   <details>
-    <summary>ファイルが正しいか確かめる</summary>
+    <summary>Windows版のファイルが正しいか確かめる</summary>
     <p>PowerShellで次を実行し、表示された値がGitHubの配布ページの<code>.sha256</code>ファイルの値と同じか確認します。</p>
     <pre><code>Get-FileHash .\KinokoEditor-*-win-x64.zip</code></pre>
+  </details>
+
+  <h3 class="platform">Mac版を使い始める</h3>
+  <ol>
+    <li>ダウンロードしたZIPファイルをダブルクリックして展開します。</li>
+    <li>展開した「Kinoko Editor」を「アプリケーション」フォルダーに移します。</li>
+    <li>下の「初めて起動するとき」の操作で、起動を許可します。</li>
+  </ol>
+  <p>キーの操作などは<a href="help-mac.html">Mac版の使い方</a>、新しい版への入れ替えは<a href="help-mac.html#update">新しい版に更新する</a>をご覧ください。</p>
+  <div class="note">
+    <h3>初めて起動するとき</h3>
+    <p>Mac版には、Appleの署名と公証（Appleによる安全確認）が付いていません。そのため、最初の起動はMacに止められます。このページまたはGitHubの配布ページから入手したファイルであることを確認できた場合は、次の操作で許可できます。</p>
+    <ol>
+      <li>「Kinoko Editor」を開き、表示された警告を「完了」で閉じます。「ゴミ箱に入れる」は押さないでください。</li>
+      <li>「システム設定」の「プライバシーとセキュリティ」を開き、下のほうにある「このまま開く」を押します。</li>
+      <li>確認の画面でもう一度「このまま開く」を押します。パスワードなどの入力を求められることがあります。</li>
+    </ol>
+    <p>会社や学校が管理しているMacでは、許可できないことがあります。その場合はご利用いただけません。Macの保護機能は無効にしないでください。</p>
+  </div>
+  <details>
+    <summary>Mac版のファイルが正しいか確かめる</summary>
+    <p>「ターミナル」で次を実行し、表示された値がGitHubの配布ページの<code>.sha256</code>ファイルの値と同じか確認します。</p>
+    <pre><code>shasum -a 256 ~/Downloads/KinokoEditor-*-mac-arm64.zip</code></pre>
   </details>
 </div></section>
 
 <section id="news"><div class="wrap">
   <h2>更新情報</h2>
   <dl class="news">
+    <div><dt><time datetime="2027-01-02">2027-01-02</time></dt><dd><a href="https://github.com/kinoko-editor/kinoko/releases/tag/v0.5.0">Ver. 0.5.0</a>を公開しました。Macでも使えるようになりました。</dd></div>
     <div><dt><time datetime="2027-01-01">2027-01-01</time></dt><dd><a href="https://github.com/kinoko-editor/kinoko/releases/tag/v0.4.0">Ver. 0.4.0</a>を公開しました。行間や段落の間隔を変えられるようになりました。</dd></div>
     <div><dt><time datetime="2027-01-01">2027-01-01</time></dt><dd><a href="https://github.com/kinoko-editor/kinoko/releases/tag/v0.3.1">Ver. 0.3.1</a>を公開しました。リッチ編集の不具合を直し、閲覧とリッチ編集の見た目をそろえました。</dd></div>
     <div><dt><time datetime="2026-12-31">2026-12-31</time></dt><dd><a href="https://github.com/kinoko-editor/kinoko/releases/tag/v0.3.0">Ver. 0.3.0</a>を公開しました。ダブルクリックした文書を、起動中の画面のタブで開くようになりました。</dd></div>
@@ -154,7 +183,8 @@
 <section><div class="wrap">
   <h2>通信について</h2>
   <p>Kinoko Editor自身は、利用状況の収集や広告の表示を行いません。</p>
-  <p>ただし、画面の表示に使っているMicrosoft Edge WebView2は、インターネットに接続している場合、独自にMicrosoftへ通信することがあります。Microsoftは、WebView2の<a href="https://learn.microsoft.com/microsoft-edge/webview2/concepts/data-privacy">必須の診断データ</a>の収集はアプリ側から停止できないと説明しています。</p>
+  <p>Mac版は、macOSに含まれるWebKitで画面を表示します。</p>
+  <p>Windows版が画面の表示に使っているMicrosoft Edge WebView2は、インターネットに接続している場合、独自にMicrosoftへ通信することがあります。Microsoftは、WebView2の<a href="https://learn.microsoft.com/microsoft-edge/webview2/concepts/data-privacy">必須の診断データ</a>の収集はアプリ側から停止できないと説明しています。</p>
 </div></section>
 </main>
 <footer><div class="wrap"><p>Kinoko Editor - キノコエディタ</p></div></footer>
